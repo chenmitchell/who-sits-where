@@ -1,4 +1,6 @@
-# 排座位與做桌牌
+# 誰坐哪
+
+**排座位、做桌牌，交給 Claude**
 
 每次辦尾牙、聚餐或開會，排座位都很花時間：誰坐主桌、誰坐誰旁邊、臨時有人不來又要重排，排完還要做桌牌。
 
@@ -6,7 +8,7 @@
 
 適合尾牙、春酒、部門聚餐、宴客、會議、來賓接待、說明會、記者會和典禮。座次以台灣的習慣為準，包含中式與西式宴會，以及國外來賓來訪的會議座次。
 
-**English**: A Claude skill for seating arrangements. Give it a guest list and it produces an editable seating chart, place cards and a check-in list. Seating follows Taiwanese etiquette, with Western banquet and American head-table styles included. Documentation is in Traditional Chinese.
+**English**: Who Sits Where is a Claude skill for seating arrangements. Give it a guest list and it produces an editable seating chart, place cards and a check-in list. Seating follows Taiwanese etiquette, with Western banquet and American head-table styles included. Documentation is in Traditional Chinese.
 
 ![範例，人名皆為虛構](docs/example.png)
 
@@ -24,12 +26,12 @@
 
 **Claude 網頁版或桌面版**
 
-1. 到本頁的 Releases 下載 `seating-planner-tw.skill`。
+1. 到本頁的 Releases 下載 `who-sits-where.skill`。
 2. 在 Claude 的技能設定裡上傳這個檔案。
 
 **Claude Code**
 
-把 `seating-planner-tw` 資料夾放到 `~/.claude/skills/` 底下。
+把 `who-sits-where` 資料夾放到 `~/.claude/skills/` 底下。
 
 ## 使用方式
 
@@ -56,7 +58,7 @@ Excel 名單至少要有「姓名」欄。有「單位」「職稱」「部門�
 
 ## 座次依據
 
-規則整理自政府機關公開的禮儀手冊，以及業者與教材的公開資料。每一條都標明是官方、慣例或建議，來源列在 [sources.md](seating-planner-tw/references/sources.md)。
+規則整理自政府機關公開的禮儀手冊，以及業者與教材的公開資料。每一條都標明是官方、慣例或建議，來源列在 [sources.md](who-sits-where/references/sources.md)。
 
 官員、民意代表和各單位負責人之間的先後，沒有查到可以直接套用的官方順序，所以由使用者決定，技能不會自行判斷。
 
